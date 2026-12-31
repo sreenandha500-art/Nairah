@@ -1,0 +1,6 @@
+{
+  "name": "Nairah",
+  "description": "Small-batch artisanal pantry staples, single-origin spices, refined sweets, and gift bundles by Nairah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
